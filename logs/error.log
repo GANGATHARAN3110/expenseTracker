@@ -1,0 +1,6 @@
+{"level":"error","message":"Auth middleware error: jwt expired","service":"user-service","timestamp":"2025-08-31 23:23:29"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:23:58"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:24:07"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:24:55"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:26:16"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:27:19"}

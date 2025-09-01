@@ -1,0 +1,64 @@
+{"level":"info","message":"✅ Database connected successfully!","service":"user-service","timestamp":"2025-08-31 23:22:11"}
+{"level":"info","message":"🚀 Server running on http://localhost:3000","service":"user-service","timestamp":"2025-08-31 23:22:11"}
+{"level":"info","message":"📚 API Documentation available at http://localhost:3000/api-docs","service":"user-service","timestamp":"2025-08-31 23:22:11"}
+{"level":"info","message":"User inserted in DB: user122221","service":"user-service","timestamp":"2025-08-31 23:23:10"}
+{"level":"info","message":"User registered: user122221","service":"user-service","timestamp":"2025-08-31 23:23:10"}
+{"level":"info","message":"POST /api/users/register 201 123ms","service":"user-service","timestamp":"2025-08-31 23:23:10"}
+{"level":"info","message":"Token generated for user: john_doe1","service":"user-service","timestamp":"2025-08-31 23:23:21"}
+{"level":"info","message":"User logged in: john_doe1","service":"user-service","timestamp":"2025-08-31 23:23:21"}
+{"level":"info","message":"POST /api/users/login 200 102ms","service":"user-service","timestamp":"2025-08-31 23:23:21"}
+{"level":"error","message":"Auth middleware error: jwt expired","service":"user-service","timestamp":"2025-08-31 23:23:29"}
+{"level":"info","message":"GET /api/users 401 6ms","service":"user-service","timestamp":"2025-08-31 23:23:29"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:23:58"}
+{"level":"info","message":"GET /api/users 401 5ms","service":"user-service","timestamp":"2025-08-31 23:23:58"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:24:07"}
+{"level":"info","message":"GET /api/users 401 4ms","service":"user-service","timestamp":"2025-08-31 23:24:07"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:24:55"}
+{"level":"info","message":"PUT /api/users/3 401 7ms","service":"user-service","timestamp":"2025-08-31 23:24:55"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:26:16"}
+{"level":"info","message":"GET /api/users 401 7ms","service":"user-service","timestamp":"2025-08-31 23:26:16"}
+{"level":"warn","message":"404 - Route not found: GET /api/","service":"user-service","timestamp":"2025-08-31 23:26:44"}
+{"level":"info","message":"GET /api/ 404 2ms","service":"user-service","timestamp":"2025-08-31 23:26:44"}
+{"level":"error","message":"Auth middleware error: \"[object Object]\" is not valid JSON","service":"user-service","timestamp":"2025-08-31 23:27:19"}
+{"level":"info","message":"GET /api/users 401 3ms","service":"user-service","timestamp":"2025-08-31 23:27:19"}
+{"level":"info","message":"POST /api/users/register 400 1ms","service":"user-service","timestamp":"2025-08-31 23:27:58"}
+{"level":"info","message":"User inserted in DB: test1","service":"user-service","timestamp":"2025-08-31 23:28:10"}
+{"level":"info","message":"User registered: test1","service":"user-service","timestamp":"2025-08-31 23:28:10"}
+{"level":"info","message":"POST /api/users/register 302 209ms","service":"user-service","timestamp":"2025-08-31 23:28:10"}
+{"level":"info","message":"GET /login?registered=true 200 60ms","service":"user-service","timestamp":"2025-08-31 23:28:10"}
+{"level":"info","message":"Token generated for user: test1","service":"user-service","timestamp":"2025-08-31 23:28:25"}
+{"level":"info","message":"User logged in: test1","service":"user-service","timestamp":"2025-08-31 23:28:25"}
+{"level":"info","message":"POST /api/users/login 302 171ms","service":"user-service","timestamp":"2025-08-31 23:28:25"}
+{"level":"info","message":"Token generated for user: test1","service":"user-service","timestamp":"2025-08-31 23:28:25"}
+{"level":"info","message":"User logged in: test1","service":"user-service","timestamp":"2025-08-31 23:28:25"}
+{"level":"info","message":"POST /api/users/login 302 180ms","service":"user-service","timestamp":"2025-08-31 23:28:25"}
+{"level":"info","message":"GET /dashboard 200 5ms","service":"user-service","timestamp":"2025-08-31 23:28:25"}
+{"level":"info","message":"GET /logout 302 0ms","service":"user-service","timestamp":"2025-08-31 23:29:19"}
+{"level":"info","message":"GET /login 200 25ms","service":"user-service","timestamp":"2025-08-31 23:29:19"}
+{"level":"warn","message":"Invalid password attempt for username: test1","service":"user-service","timestamp":"2025-08-31 23:29:25"}
+{"level":"warn","message":"Login failed for username: test1","service":"user-service","timestamp":"2025-08-31 23:29:25"}
+{"level":"info","message":"POST /api/users/login 302 169ms","service":"user-service","timestamp":"2025-08-31 23:29:25"}
+{"level":"info","message":"GET /login?error=invalid_credentials 200 3ms","service":"user-service","timestamp":"2025-08-31 23:29:25"}
+{"level":"info","message":"Token generated for user: test1","service":"user-service","timestamp":"2025-08-31 23:29:27"}
+{"level":"info","message":"User logged in: test1","service":"user-service","timestamp":"2025-08-31 23:29:27"}
+{"level":"info","message":"POST /api/users/login 302 189ms","service":"user-service","timestamp":"2025-08-31 23:29:27"}
+{"level":"info","message":"GET /dashboard 304 3ms","service":"user-service","timestamp":"2025-08-31 23:29:27"}
+{"level":"warn","message":"Login attempt with non-existent username: test1123","service":"user-service","timestamp":"2025-08-31 23:29:35"}
+{"level":"warn","message":"Login failed for username: test1123","service":"user-service","timestamp":"2025-08-31 23:29:35"}
+{"level":"info","message":"POST /api/users/login 302 5ms","service":"user-service","timestamp":"2025-08-31 23:29:35"}
+{"level":"info","message":"GET /login?error=invalid_credentials 304 1ms","service":"user-service","timestamp":"2025-08-31 23:29:35"}
+{"level":"info","message":"Token generated for user: test1","service":"user-service","timestamp":"2025-08-31 23:29:43"}
+{"level":"info","message":"User logged in: test1","service":"user-service","timestamp":"2025-08-31 23:29:43"}
+{"level":"info","message":"POST /api/users/login 302 188ms","service":"user-service","timestamp":"2025-08-31 23:29:43"}
+{"level":"info","message":"GET /dashboard 304 58ms","service":"user-service","timestamp":"2025-08-31 23:29:43"}
+{"level":"info","message":"GET /api-docs 301 11ms","service":"user-service","timestamp":"2025-08-31 23:33:08"}
+{"level":"info","message":"GET /api-docs/ 200 33ms","service":"user-service","timestamp":"2025-08-31 23:33:08"}
+{"level":"info","message":"GET /api-docs/swagger-ui-init.js 200 3ms","service":"user-service","timestamp":"2025-08-31 23:33:08"}
+{"level":"info","message":"GET /api-docs/swagger-ui.css 200 59ms","service":"user-service","timestamp":"2025-08-31 23:33:08"}
+{"level":"info","message":"GET /api-docs/swagger-ui-standalone-preset.js 200 58ms","service":"user-service","timestamp":"2025-08-31 23:33:08"}
+{"level":"info","message":"GET /api-docs/swagger-ui-bundle.js 200 98ms","service":"user-service","timestamp":"2025-08-31 23:33:08"}
+{"level":"info","message":"GET /api-docs/favicon-32x32.png 200 2ms","service":"user-service","timestamp":"2025-08-31 23:33:09"}
+{"level":"info","message":"GET /health 200 1ms","service":"user-service","timestamp":"2025-08-31 23:34:13"}
+{"level":"warn","message":"404 - Route not found: GET /favicon.ico","service":"user-service","timestamp":"2025-08-31 23:34:14"}
+{"level":"info","message":"GET /favicon.ico 404 7ms","service":"user-service","timestamp":"2025-08-31 23:34:14"}
+{"level":"info","message":"Shutting down server...","service":"user-service","timestamp":"2025-08-31 23:52:10"}
