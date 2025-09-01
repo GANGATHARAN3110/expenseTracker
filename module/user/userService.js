@@ -74,8 +74,14 @@ class UserService {
 
   async getAllUsers() {
     try {
-      const [rows] = await db.query(`
-        SELECT u.id, u.first_name, u.last_name, u.username, u.role_id, r.name as role_name
+      const [rows] = await db.query(/*sql*/`
+        SELECT
+          u.id, 
+          u.first_name, 
+          u.last_name, 
+          u.username, 
+          u.role_id, 
+          r.name as role_name
         FROM users u 
         JOIN roles r ON u.role_id = r.id 
         ORDER BY u.id

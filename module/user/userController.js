@@ -166,6 +166,12 @@ class UserController {
       res.status(500).json({ error: "Internal server error" });
     }
   }
+
+  async validateForm(Body) {
+    const errors = []
+
+    return errors
+  }
 }
 
 module.exports = new UserController();

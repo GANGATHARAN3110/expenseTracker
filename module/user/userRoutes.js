@@ -115,10 +115,11 @@ const authMiddleware = require("../../middleware/auth");
                $ref: '#/components/schemas/Error'
  */
 router.put("/:id", authMiddleware("write"), userController.updateUser);
+
+
 router.delete("/:id", authMiddleware("delete"), userController.deleteUser);
 
-module.exports = router;
-   /*     schema:
+/*     schema:
              $ref: '#/components/schemas/RegisterRequest'
       responses:
        201:
@@ -294,3 +295,4 @@ router.get("/", authMiddleware("read"), userController.getAllUsers);
  */
 router.get("/:username", authMiddleware("read"), userController.getUserByUsername);
 
+module.exports = router;

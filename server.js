@@ -1,21 +1,21 @@
 const express = require("express");
-const cors = require("cors");
 const dotenv = require("dotenv");
 const path = require('path');
-const cookieParser = require('cookie-parser');
 const swaggerUi = require('swagger-ui-express');
 const swaggerSpec = require('./config/swagger');
+
+const initMiddleware = require('./middleware/index');
+
+const initModule = require('./module/index');
+
 
 // Load environment variables
 dotenv.config();
 
 const db = require("./config/db");
 const logger = require("./config/logger");
-const requestLogger = require("./middleware/loggerMiddleware");
-const requestIdMiddleware = require("./middleware/requestId");
 
 // Routes
-const userRoutes = require("./controllers/user/userRoutes");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -24,19 +24,16 @@ const PORT = process.env.PORT || 3000;
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views', 'users'));
 
-// Middleware
-app.use(express.json());
-app.use(express.urlencoded({ extended: true })); // For form data
-app.use(cookieParser()); // For handling cookies
-app.use(cors());
-app.use(requestIdMiddleware);
-app.use(requestLogger);
+// init all middlewares
+initMiddleware(app)
+
+//init modules
+initModule(app)
 
 // Swagger documentation
 app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 // API Routes
-app.use("/api/users", userRoutes);
 
 // Web Routes (for EJS views)
 app.get("/", (req, res) => {
